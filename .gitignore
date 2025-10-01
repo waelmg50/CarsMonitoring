@@ -1,0 +1,26 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/CarsMonitoring/FileContentIndex
+/.vs/CarsMonitoring/v17
+*.sqlite
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/.vs/CarsMonitoring/FileContentIndex
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/.vs/CarsMonitoring/v17/.wsuo
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/.vs/CarsMonitoring/v17/DocumentLayout.json
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/.vs/VSWorkspaceState.json
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring/.vs/CarsMonitoring.csproj.dtbcache.json
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring/bin/CarsMonitoring
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring/bin
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring/obj/Debug
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.DBContext/bin/Debug
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.DBContext/.vs
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.DBContext/obj/Debug
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.Models/bin/Debug
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.Models/obj
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.Repositories/bin/Debug
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.Repositories/obj/Debug
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.Services/bin/Debug
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/CarsMonitoring.Services/obj
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/Utilities/bin/Debug
+/CarsMonitoring/CarsMonitoring/CarsMonitoring/Utilities/obj
